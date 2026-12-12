@@ -42,7 +42,8 @@ INSTALLED_APPS = [
     'rest_framework',
 
     # Local apps 
-    'students'
+    'students',
+    'employee'
 ]
 
 MIDDLEWARE = [
